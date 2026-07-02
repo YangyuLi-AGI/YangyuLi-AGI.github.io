@@ -80,7 +80,5 @@ style="border:none; border-radius:12px;">
 
 <p style="margin-top:12px; font-size:0.95rem; color:#666; font-style:italic;">
 
-Presentation slides discussing practical implementation strategies of Map Algebra in different GIS environments.
-
 </p>
 
